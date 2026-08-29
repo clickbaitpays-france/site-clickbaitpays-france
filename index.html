@@ -1,107 +1,477 @@
-<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>ClickBaitPays France</title>
+
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#06172b;color:#eef7ff;font-family:Arial,sans-serif}
-nav{position:sticky;top:0;z-index:9;background:#06172bee;border-bottom:1px solid #1b4467;padding:17px 6%;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:22px;font-weight:800}.logo em{font-style:normal;color:#18d5bd}nav a{color:#dcecff;text-decoration:none;margin-left:20px}
-.hero{padding:75px 7%;background:linear-gradient(120deg,#145c70,#102a4b 55%,#102542)}
-.badge{display:inline-block;background:#18d5bd;color:#042033;font-weight:800;padding:10px 16px;border-radius:30px}
-h1{font-size:58px;max-width:900px;line-height:1.05;margin:22px 0}.hero p{font-size:19px;max-width:850px;line-height:1.55}
-.btn{display:inline-block;margin-top:18px;padding:15px 22px;background:#18d5bd;color:#041d2d;text-decoration:none;font-weight:800;border-radius:11px}
-main{max-width:1200px;margin:auto;padding:55px 25px}h2{font-size:34px;margin-bottom:8px}.lead{color:#c8dded;margin-bottom:28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:17px}
-.level{border:1px solid #27577d;background:#102b4b;border-radius:16px;overflow:hidden}
-.level summary{list-style:none;cursor:pointer;padding:21px;display:grid;grid-template-columns:1fr auto auto;gap:15px;align-items:center;font-size:18px}
-.level summary::-webkit-details-marker{display:none}.level summary strong{color:#18d5bd}.level summary i{font-style:normal;font-size:23px}
-.inside{border-top:1px solid #27577d;padding:20px;background:#0b223d}
-.inside>div{display:flex;justify-content:space-between;margin:8px 0;padding:10px;background:#102f52;border-radius:9px}
-.inside small{color:#bcd1e1}.inside p{line-height:1.55;color:#d7e8f5;font-size:14px}
-.inside a{display:inline-block;background:#18d5bd;color:#052033;text-decoration:none;font-weight:800;padding:11px 16px;border-radius:9px}
-.warn{margin-top:30px;border:1px solid #9b7411;background:#30280e;padding:18px;border-radius:13px;color:#ffe588;line-height:1.5}
-.cta{margin-top:45px;text-align:center;background:#103758;padding:35px;border-radius:18px}footer{text-align:center;color:#91abc0;padding:30px;font-size:13px}
-@media(max-width:650px){nav .links{display:none}h1{font-size:39px}.hero{padding:50px 22px}main{padding:38px 16px}}
-</style></head>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:linear-gradient(180deg,#06172b 0%,#081c35 45%,#0b1630 100%);
+  color:#eef7ff;
+  font-family:Arial,sans-serif
+}
+nav{
+  position:sticky;
+  top:0;
+  z-index:9;
+  background:linear-gradient(90deg,#07172dF2,#102b4bF2,#28194aF2);
+  border-bottom:1px solid #4a77a5;
+  padding:17px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center
+}
+.logo{
+  font-size:22px;
+  font-weight:800;
+  background:linear-gradient(90deg,#ffffff,#62e6d0,#ffd166);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent
+}
+.logo em{font-style:normal;color:inherit}
+nav a{color:#dcecff;text-decoration:none;margin-left:20px}
+
+.hero{
+  padding:75px 7%;
+  background:
+  radial-gradient(circle at 12% 20%,#18d5bd55,transparent 28%),
+  radial-gradient(circle at 86% 16%,#9b5cff55,transparent 28%),
+  linear-gradient(120deg,#0b5271,#172d59 52%,#35185e)
+}
+.badge{
+  display:inline-block;
+  background:linear-gradient(90deg,#18d5bd,#63e6be,#ffd166);
+  color:#042033;
+  font-weight:800;
+  padding:10px 16px;
+  border-radius:30px;
+  box-shadow:0 8px 22px #18d5bd33
+}
+h1{
+  font-size:58px;
+  max-width:900px;
+  line-height:1.05;
+  margin:22px 0;
+  background:linear-gradient(90deg,#fff,#c4f7ff,#ffe6a7);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent
+}
+.hero p{font-size:19px;max-width:850px;line-height:1.55}
+
+.btn{
+  display:inline-block;
+  margin-top:18px;
+  padding:15px 22px;
+  background:linear-gradient(90deg,#18d5bd,#52e2a7,#ffd166);
+  color:#041d2d;
+  text-decoration:none;
+  font-weight:800;
+  border-radius:11px;
+  box-shadow:0 10px 26px #18d5bd30;
+  transition:.2s
+}
+.btn:hover{transform:translateY(-2px)}
+
+main{max-width:1200px;margin:auto;padding:55px 25px}
+h2{font-size:34px;margin-bottom:8px;color:#fff}
+.lead{color:#c8dded;margin-bottom:28px}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:17px
+}
+.level{
+  border:1px solid #27577d;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 12px 30px #0004;
+  transition:.2s
+}
+.level:hover{transform:translateY(-3px)}
+.level summary{
+  list-style:none;
+  cursor:pointer;
+  padding:21px;
+  display:grid;
+  grid-template-columns:1fr auto auto;
+  gap:15px;
+  align-items:center;
+  font-size:18px
+}
+.level summary::-webkit-details-marker{display:none}
+.level summary i{font-style:normal;font-size:23px}
+
+.level:nth-of-type(1){background:linear-gradient(135deg,#0f3556,#0d5c69);border-color:#1fd8c4}
+.level:nth-of-type(2){background:linear-gradient(135deg,#18305a,#244c91);border-color:#4f8cff}
+.level:nth-of-type(3){background:linear-gradient(135deg,#2a285e,#583a91);border-color:#9b6dff}
+.level:nth-of-type(4){background:linear-gradient(135deg,#4a274e,#8a3f75);border-color:#f06bad}
+.level:nth-of-type(5){background:linear-gradient(135deg,#5a3924,#956221);border-color:#ffb84d}
+.level:nth-of-type(6){background:linear-gradient(135deg,#493c16,#85751a);border-color:#e7d341}
+.level:nth-of-type(7){background:linear-gradient(135deg,#173d31,#26735b);border-color:#53d68f}
+
+.inside{border-top:1px solid #27577d;padding:20px;background:#071a30cc}
+.inside>div{
+  display:flex;
+  justify-content:space-between;
+  margin:8px 0;
+  padding:10px;
+  background:#ffffff10;
+  border:1px solid #ffffff14;
+  border-radius:9px
+}
+.inside small{color:#bcd1e1}
+.inside p{line-height:1.55;color:#d7e8f5;font-size:14px}
+.inside a{
+  display:inline-block;
+  background:linear-gradient(90deg,#18d5bd,#55e2b0,#ffd166);
+  color:#052033;
+  text-decoration:none;
+  font-weight:800;
+  padding:11px 16px;
+  border-radius:9px
+}
+
+.warn{
+  margin-top:30px;
+  border:1px solid #d5a72b;
+  background:linear-gradient(135deg,#4b3510,#34220b);
+  padding:18px;
+  border-radius:13px;
+  color:#ffe6a0;
+  line-height:1.5
+}
+
+.how,.videos,.faq{margin-top:42px}
+.howgrid,.videogrid,.faqgrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+  margin-top:22px
+}
+.howcard,.videocard,.faqcard{
+  background:linear-gradient(145deg,#102b4b,#16255d);
+  border:1px solid #365e94;
+  border-radius:18px;
+  padding:20px;
+  box-shadow:0 12px 30px #0005
+}
+.howcard b{
+  display:inline-grid;
+  place-items:center;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#18d5bd,#7b5cff);
+  margin-bottom:10px
+}
+.videocard{padding:12px;overflow:hidden}
+.video-wrap{
+  position:relative;
+  padding-top:56.25%;
+  border-radius:13px;
+  overflow:hidden;
+  background:#050b14
+}
+.video-thumb{
+  position:absolute;
+  inset:0;
+  display:block;
+  text-decoration:none;
+  background:#0a1525
+}
+.video-thumb img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block
+}
+.playbtn{
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:68px;
+  height:50px;
+  border-radius:14px;
+  background:#e62117;
+  color:#fff;
+  display:grid;
+  place-items:center;
+  font-size:27px;
+  box-shadow:0 6px 18px #0008
+}
+.video-thumb:hover .playbtn{
+  transform:translate(-50%,-50%) scale(1.08)
+}
+.videocard h3{margin:14px 8px 5px}
+.faqcard h3{color:#ffd166;margin-top:0}
+
+.buytip{
+  margin-top:24px;
+  padding:20px;
+  border-radius:16px;
+  background:linear-gradient(135deg,#3a214f,#153d58);
+  border:1px solid #9b68bd
+}
+
+.bigcta,.cta{
+  text-align:center;
+  margin:42px 0;
+  padding:34px 20px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#123d6b,#39246c)
+}
+footer{
+  text-align:center;
+  color:#91abc0;
+  padding:30px;
+  font-size:13px
+}
+
+@media(max-width:650px){
+  nav .links{display:none}
+  h1{font-size:39px}
+  .hero{padding:50px 22px}
+  main{padding:38px 16px}
+}
+</style>
+</head>
+
 <body>
-<nav><div class="logo">ClickBaitPays <em>France</em></div><div class="links"><a href="#niveaux">Niveaux</a><a href="#inscription">S'inscrire</a></div></nav>
-<section class="hero"><span class="badge">GUIDE FRANCOPHONE • 2026</span><h1>Les niveaux ClickBaitPays, simplement expliqués.</h1>
-<p>Cliquez sur chaque niveau pour afficher les informations correspondantes et accéder au bouton d'inscription.</p>
-<a class="btn" href="#niveaux">Voir les niveaux 1 à 7</a></section>
-<main>
-<section id="niveaux"><h2>Niveaux 1 à 7</h2><p class="lead">Cliquez sur une carte : elle s'ouvre pour afficher les détails.</p>
-<div class="grid">
-<details class="level">
-  <summary><span>Niveau 1</span><strong>14 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>14 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>17,17 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
 
-<details class="level">
-  <summary><span>Niveau 2</span><strong>88 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>88 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>101,74 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
+<nav>
+  <div class="logo">ClickBaitPays <em>France</em></div>
+  <div class="links">
+    <a href="#niveaux">Niveaux</a>
+    <a href="#fonctionnement">Comment ça marche</a>
+    <a href="#videos">Vidéos</a>
+    <a href="#faq">FAQ</a>
+    <a href="#inscription">S'inscrire</a>
   </div>
-</details>
+</nav>
 
-<details class="level">
-  <summary><span>Niveau 3</span><strong>165 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>165 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>194,40 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
-
-<details class="level">
-  <summary><span>Niveau 4</span><strong>330 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>330 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>388,80 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
-
-<details class="level">
-  <summary><span>Niveau 5</span><strong>660 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>660 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>777,60 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
-
-<details class="level">
-  <summary><span>Niveau 6</span><strong>1 440 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>1 440 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>1 555,20 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
-
-<details class="level">
-  <summary><span>Niveau 7</span><strong>2 640 $</strong><i>+</i></summary>
-  <div class="inside">
-    <div><small>Montant indiqué</small><b>2 640 $</b></div>
-    <div><small>Fin de cycle indiquée</small><b>3 240,00 $</b></div>
-    <p>Ces chiffres correspondent aux informations fournies dans vos supports. Vérifiez toujours les conditions, la durée, les frais et les montants actuellement affichés par ClickBaitPays avant tout achat.</p>
-    <a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire</a>
-  </div>
-</details>
-</div>
-<div class="warn"><b>Information importante :</b> les montants affichés sont ceux fournis dans vos supports et ne constituent pas une promesse ou une garantie de rendement. Vérifiez les informations en vigueur sur la plateforme avant toute décision.</div>
+<section class="hero">
+  <span class="badge">GUIDE FRANCOPHONE • 2026</span>
+  <h1>Les niveaux ClickBaitPays, simplement expliqués.</h1>
+  <p>Cliquez sur chaque niveau pour afficher les informations correspondantes et accéder au bouton d'inscription.</p>
+  <a class="btn" href="#niveaux">Voir les niveaux 1 à 7</a>
 </section>
-<section class="cta" id="inscription"><h2>Accéder à l'inscription</h2><p>Le bouton ouvre votre lien d'inscription ClickBaitPays.</p><a class="btn" href="https://clickbaitpays.me/?ref=yalimapo" target="_blank" rel="noopener">S'inscrire maintenant</a></section>
-</main><footer>Présentation indépendante • Vérifiez toujours les conditions officielles de la plateforme.</footer>
-</body></html>
+
+<main>
+
+<section id="niveaux">
+<h2>Niveaux 1 à 7</h2>
+<p class="lead">Cliquez sur une carte : elle s'ouvre pour afficher les détails.</p>
+
+<div class="grid">
+
+<details class="level">
+<summary><span>Niveau 1</span><strong>14 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>14 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>17,17 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 2</span><strong>84 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>84 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>101,74 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 3</span><strong>165 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>165 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>194,40 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 4</span><strong>330 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>330 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>388,80 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 5</span><strong>660 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>660 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>777,60 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 6</span><strong>1 320 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>1 320 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>1 555,20 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+<details class="level">
+<summary><span>Niveau 7</span><strong>2 640 $</strong><i>+</i></summary>
+<div class="inside">
+<div><small>Montant indiqué</small><b>2 640 $</b></div>
+<div><small>Fin de cycle indiquée</small><b>3 240,00 $</b></div>
+<p>Vérifiez toujours les conditions, la durée et les frais affichés sur la plateforme avant tout achat.</p>
+<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
+</div>
+</details>
+
+</div>
+
+<div class="warn">
+<b>Information importante :</b> les montants affichés sont donnés à titre informatif et ne constituent pas une garantie de rendement.
+</div>
+</section>
+
+<section class="how" id="fonctionnement">
+<h2>Comment ça marche ?</h2>
+<p class="lead">Les principales étapes pour utiliser la plateforme.</p>
+
+<div class="howgrid">
+<div class="howcard">
+<b>1</b>
+<h3>Inscription</h3>
+<p>Créez votre compte à partir du bouton d'inscription.</p>
+</div>
+
+<div class="howcard">
+<b>2</b>
+<h3>Choisir un niveau</h3>
+<p>Consultez les niveaux 1 à 7 et vérifiez les montants affichés.</p>
+</div>
+
+<div class="howcard">
+<b>3</b>
+<h3>Acheter une campagne</h3>
+<p>Au moment de l'achat, préparez un texte publicitaire ainsi qu'un lien vers votre publicité.</p>
+</div>
+
+<div class="howcard">
+<b>4</b>
+<h3>Suivre la campagne</h3>
+<p>Consultez votre tableau de bord pour suivre votre campagne.</p>
+</div>
+</div>
+
+<div class="buytip">
+<strong>🛒 Important au moment de l'achat :</strong>
+préparez un texte écrit pour votre publicité ainsi qu'un lien vers la publicité à promouvoir.
+</div>
+</section>
+
+<section class="videos" id="videos">
+<h2>🎬 Vidéos ClickBaitPays</h2>
+<p class="lead">Cliquez sur une vidéo pour l'ouvrir directement sur YouTube.</p>
+
+<div class="videogrid">
+
+<div class="videocard">
+<div class="video-wrap">
+<a class="video-thumb" href="https://youtu.be/auGaAshkTLY" target="_blank">
+<img src="https://i.ytimg.com/vi/auGaAshkTLY/hqdefault.jpg" alt="Première campagne">
+<span class="playbtn">▶</span>
+</a>
+</div>
+<h3>Première campagne</h3>
+</div>
+
+<div class="videocard">
+<div class="video-wrap">
+<a class="video-thumb" href="https://youtu.be/UyoyoRVwcAM" target="_blank">
+<img src="https://i.ytimg.com/vi/UyoyoRVwcAM/hqdefault.jpg" alt="Tutoriel ClickBaitPays">
+<span class="playbtn">▶</span>
+</a>
+</div>
+<h3>Tutoriel ClickBaitPays</h3>
+</div>
+
+<div class="videocard">
+<div class="video-wrap">
+<a class="video-thumb" href="https://youtu.be/UlkJMiipQlY" target="_blank">
+<img src="https://i.ytimg.com/vi/UlkJMiipQlY/hqdefault.jpg" alt="Retrait tutoriel">
+<span class="playbtn">▶</span>
+</a>
+</div>
+<h3>Retrait — tutoriel</h3>
+</div>
+
+<div class="videocard">
+<div class="video-wrap">
+<a class="video-thumb" href="https://youtu.be/nOYok7H9hc4" target="_blank">
+<img src="https://i.ytimg.com/vi/nOYok7H9hc4/hqdefault.jpg" alt="Stratégies">
+<span class="playbtn">▶</span>
+</a>
+</div>
+<h3>Stratégies — guide</h3>
+</div>
+
+</div>
+</section>
+
+<section class="faq" id="faq">
+<h2>❓ Questions fréquentes</h2>
+
+<div class="faqgrid">
+<div class="faqcard">
+<h3>Avant d'acheter ?</h3>
+<p>Vérifiez le prix, les frais, la durée et les conditions directement sur la plateforme.</p>
+</div>
+
+<div class="faqcard">
+<h3>Que préparer ?</h3>
+<p>Préparez votre texte publicitaire ainsi que le lien de votre publicité.</p>
+</div>
+
+<div class="faqcard">
+<h3>Les montants sont-ils garantis ?</h3>
+<p>Non. Vérifiez toujours les informations en vigueur avant toute décision.</p>
+</div>
+</div>
+</section>
+
+<section class="bigcta">
+<h2>Prêt à découvrir ClickBaitPays ?</h2>
+<p>Consultez les informations et les tutoriels avant de commencer.</p>
+<a class="btn" href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">🚀 Commencer maintenant</a>
+</section>
+
+<section class="cta" id="inscription">
+<h2>Accéder à l'inscription</h2>
+<p>Le bouton ouvre votre lien d'inscription ClickBaitPays.</p>
+<a class="btn" href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire maintenant</a>
+</section>
+
+</main>
+
+<footer>
+Présentation indépendante • Vérifiez toujours les conditions officielles de la plateforme.
+</footer>
+
+</body>
+</html>
