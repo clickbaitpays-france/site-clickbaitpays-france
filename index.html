@@ -1,605 +1,455 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ClickBaitPays France</title>
+<title>Guide indépendant ClickBaitPays — Michel</title>
 
 <style>
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-
 body{
 margin:0;
-background:linear-gradient(180deg,#06172b 0%,#081c35 45%,#0b1630 100%);
-color:#eef7ff;
 font-family:Arial,sans-serif;
+background:#071526;
+color:#eef5ff
 }
-
-nav{
-position:sticky;
-top:0;
-z-index:9;
-background:linear-gradient(90deg,#07172d,#102b4b,#28194a);
-border-bottom:1px solid #4a77a5;
-padding:17px 6%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-}
-
-.logo{
-font-size:22px;
-font-weight:800;
-color:#62e6d0;
-}
-
-nav a{
-color:#dcecff;
-text-decoration:none;
-margin-left:20px;
-}
-
+a{color:inherit}
 .hero{
-padding:75px 7%;
-background:
-radial-gradient(circle at 12% 20%,#18d5bd55,transparent 28%),
-radial-gradient(circle at 86% 16%,#9b5cff55,transparent 28%),
-linear-gradient(120deg,#0b5271,#172d59 52%,#35185e);
+min-height:78vh;
+display:grid;
+place-items:center;
+text-align:center;
+padding:55px 20px;
+background:radial-gradient(circle at top,#17395b,#071526 65%)
 }
-
 .badge{
 display:inline-block;
-background:linear-gradient(90deg,#18d5bd,#63e6be,#ffd166);
-color:#042033;
-font-weight:800;
-padding:10px 16px;
+border:1px solid #c8a84d;
+color:#f4d87a;
 border-radius:30px;
+padding:8px 15px
 }
-
-h1{
-font-size:58px;
-max-width:900px;
-line-height:1.05;
-margin:22px 0;
+.hero h1{
+font-size:clamp(38px,7vw,78px);
+margin:20px 0 10px
 }
-
+.hero h1 span{color:#e0bd55}
 .hero p{
+max-width:780px;
+margin:0 auto 25px;
+color:#c9d7e8;
 font-size:19px;
-max-width:850px;
-line-height:1.55;
+line-height:1.6
 }
-
 .btn{
 display:inline-block;
-margin-top:18px;
-padding:15px 22px;
-background:linear-gradient(90deg,#18d5bd,#52e2a7,#ffd166);
-color:#041d2d;
 text-decoration:none;
-font-weight:800;
-border-radius:11px;
+background:#d6b653;
+color:#071526;
+font-weight:bold;
+padding:15px 24px;
+border-radius:10px;
+margin:6px
 }
-
-main{
-max-width:1200px;
+.btn.alt{
+background:transparent;
+color:white;
+border:1px solid #7790aa
+}
+.wrap{
+max-width:1100px;
 margin:auto;
-padding:55px 25px;
+padding:60px 20px
 }
-
-h2{
-font-size:34px;
-margin-bottom:8px;
+.title{
+text-align:center;
+margin-bottom:35px
 }
-
-.lead{
-color:#c8dded;
-margin-bottom:28px;
-}
-
 .grid{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-gap:17px;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:18px
 }
-
-.level{
-border:1px solid #4f8cff;
-background:#102b4b;
-border-radius:16px;
-overflow:hidden;
-box-shadow:0 12px 30px #0004;
+.card{
+background:#0d2137;
+border:1px solid #203c58;
+border-radius:18px;
+padding:25px;
+box-shadow:0 15px 40px #0004
 }
-
-.level summary{
-list-style:none;
-cursor:pointer;
-padding:21px;
-display:grid;
-grid-template-columns:1fr auto auto;
-gap:15px;
-align-items:center;
-font-size:18px;
+.num{
+color:#e0bd55;
+font-size:28px;
+font-weight:bold
 }
-
-.level summary strong{
-color:#62e6d0;
+.card p,.muted{
+color:#b9c9da;
+line-height:1.55
 }
-
-.level summary i{
-font-style:normal;
-font-size:23px;
-}
-
-.inside{
-border-top:1px solid #27577d;
-padding:20px;
-background:#071a30;
-}
-
-.inside>div{
-display:flex;
-justify-content:space-between;
-margin:8px 0;
-padding:10px;
-background:#ffffff10;
-border-radius:9px;
-}
-
-.inside p{
-line-height:1.55;
-font-size:14px;
-}
-
-.inside a{
-display:inline-block;
-background:linear-gradient(90deg,#18d5bd,#55e2b0,#ffd166);
-color:#052033;
-text-decoration:none;
-font-weight:800;
-padding:11px 16px;
-border-radius:9px;
-}
-
 .warn{
-margin-top:30px;
-border:1px solid #d5a72b;
-background:#4b3510;
-padding:18px;
-border-radius:13px;
-color:#ffe6a0;
-line-height:1.5;
-}
-
-.how{
-margin-top:50px;
-}
-
-.howgrid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px;
-margin-top:22px;
-}
-
-.howcard{
-background:linear-gradient(145deg,#102b4b,#16255d);
-border:1px solid #365e94;
-border-radius:18px;
+background:#151f2b;
+border-left:4px solid #d6b653;
 padding:20px;
-box-shadow:0 12px 30px #0005;
+border-radius:10px;
+margin-top:35px
 }
-
-.howcard b{
-display:inline-grid;
-place-items:center;
-width:38px;
-height:38px;
-border-radius:50%;
-background:linear-gradient(135deg,#18d5bd,#7b5cff);
-}
-
-.buytip{
-margin-top:24px;
-padding:20px;
-border-radius:16px;
-background:linear-gradient(135deg,#3a214f,#153d58);
-border:1px solid #9b68bd;
-}
-
-.faq{
-margin-top:50px;
-}
-
-.faqgrid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px;
-}
-
-.faqcard{
-background:linear-gradient(145deg,#102b4b,#16255d);
-border:1px solid #365e94;
-border-radius:18px;
-padding:20px;
-}
-
-.faqcard h3{
-color:#ffd166;
-}
-
-.bigcta{
+.cta{
 text-align:center;
-margin:50px 0;
-padding:35px 20px;
+background:#0d2137;
 border-radius:22px;
-background:linear-gradient(135deg,#123d6b,#39246c);
+padding:40px;
+margin-top:40px
 }
-
 footer{
 text-align:center;
-color:#91abc0;
-padding:30px;
-font-size:13px;
+color:#8295a8;
+padding:35px 20px;
+border-top:1px solid #19334c
 }
-
-@media(max-width:650px){
-nav .links{display:none}
-h1{font-size:39px}
-.hero{padding:50px 22px}
-main{padding:38px 16px}
+.video{
+position:relative;
+padding-bottom:56.25%;
+height:0;
+overflow:hidden;
+border-radius:12px;
+background:#071526
+}
+.video iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:0
+}
+@media(max-width:600px){
+.hero{min-height:auto}
+.hero h1{font-size:42px}
 }
 </style>
 </head>
 
 <body>
 
-<nav>
-<div class="logo">ClickBaitPays France</div>
-<div class="links">
-<a href="#debuter">Je débute</a>
-<a href="#niveaux">Niveaux</a>
-<a href="#fonctionnement">Comment ça marche</a>
-<a href="#faq">FAQ</a>
-  <a href="#videos">🎬 Vidéos</a>
-</div>
-</nav>
-
 <section class="hero">
-<span class="badge">GUIDE FRANCOPHONE • 2026</span>
+<div>
 
-<h1>Découvrez ClickBaitPays simplement.</h1>
+<div class="badge">
+GUIDE PERSONNEL • INDÉPENDANT
+</div>
+
+<h1>
+Comprendre <span>ClickBaitPays</span>
+</h1>
 
 <p>
-Un guide en français pour découvrir les niveaux,
-comprendre les principales étapes et consulter
-les informations avant de commencer.
+Un espace clair et professionnel pour découvrir le fonctionnement général
+de la plateforme, les campagnes publicitaires, le parrainage et les
+précautions essentielles avant toute décision.
 </p>
 
-<a class="btn" href="#debuter">
-🚀 JE DÉBUTE — EXPLIQUEZ-MOI
+<a class="btn" href="#guide">
+Découvrir le guide
 </a>
+
+<a class="btn alt"
+href="https://clickbaitpays.me/?ref=yalimapo"
+target="_blank"
+rel="noopener">
+Découvrir ClickBaitPays
+</a>
+
+<a class="btn alt"
+href="https://t.me/+FY6iF0VDSOtlNTk0"
+target="_blank"
+rel="noopener">
+💬 Rejoindre le groupe Telegram
+</a>
+
+</div>
 </section>
 
-<main>
 
-<section id="debuter">
+<main class="wrap" id="guide">
 
-<h2>🚀 Je débute — expliquez-moi</h2>
+<div class="title">
 
-<p class="lead">
-Suivez ces étapes dans l'ordre pour découvrir le fonctionnement.
+<h2>Le fonctionnement, simplement</h2>
+
+<p class="muted">
+Prenez le temps de comprendre chaque étape avant d'utiliser
+une plateforme impliquant des crypto-actifs.
 </p>
 
-<div class="howgrid">
-
-<div class="howcard">
-<b>1</b>
-<h3>Créer son compte</h3>
-<p>Commencez par créer votre compte avec le bouton d'inscription.</p>
 </div>
 
-<div class="howcard">
-<b>2</b>
-<h3>Effectuer un dépôt</h3>
-<p>Consultez la plateforme pour connaître les moyens de dépôt disponibles et les conditions applicables.</p>
-</div>
-
-<div class="howcard">
-<b>3</b>
-<h3>Choisir son niveau</h3>
-<p>Consultez les niveaux 1 à 7 et choisissez celui correspondant à votre budget.</p>
-</div>
-
-<div class="howcard">
-<b>4</b>
-<h3>Acheter une campagne</h3>
-<p>Lors de l'achat de la campagne, préparez votre publicité.</p>
-</div>
-
-<div class="howcard">
-<b>5</b>
-<h3>Suivre la campagne</h3>
-<p>Consultez régulièrement votre tableau de bord et les informations de votre compte.</p>
-</div>
-
-<div class="howcard">
-<b>6</b>
-<h3>Fin de campagne</h3>
-<p>Consultez votre compte et vérifiez les options disponibles selon les conditions de la plateforme.</p>
-</div>
-
-</div>
-
-<div class="buytip">
-<strong>⚠️ IMPORTANT AU MOMENT DE L'ACHAT :</strong>
-préparez un <strong>texte écrit pour votre publicité</strong>
-ainsi qu'un <strong>lien vers la publicité à promouvoir</strong>.
-</div>
-
-</section>
-
-<section id="niveaux" style="margin-top:60px">
-
-<h2>💎 Niveaux 1 à 7</h2>
-
-<p class="lead">
-Cliquez sur un niveau pour afficher les informations.
-</p>
 
 <div class="grid">
 
-<details class="level">
-<summary><span>Niveau 1</span><strong>14 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>14 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>17,17 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 2</span><strong>84 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>84 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>101,74 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 3</span><strong>165 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>165 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>194,40 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 4</span><strong>330 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>330 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>388,80 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 5</span><strong>660 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>660 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>777,60 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 6</span><strong>1 320 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>1 320 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>1 555,20 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
-<details class="level">
-<summary><span>Niveau 7</span><strong>2 640 $</strong><i>+</i></summary>
-<div class="inside">
-<div><small>Montant indiqué</small><b>2 640 $</b></div>
-<div><small>Fin de cycle indiquée</small><b>3 240,00 $</b></div>
-<a href="https://clickbaitpays.me/?ref=yalimapo" target="_blank">S'inscrire</a>
-</div>
-</details>
-
+<div class="card">
+<div class="num">01</div>
+<h3>Découvrir</h3>
+<p>
+Consultez les informations disponibles et vérifiez les
+conditions actuelles de la plateforme.
+</p>
 </div>
 
-<div class="warn">
-<strong>⚠️ Information importante :</strong>
-les montants présentés sont informatifs et ne constituent pas
-une promesse ou une garantie de rendement.
-Vérifiez toujours les prix, frais, durées, risques et conditions
-actuellement affichés par la plateforme avant toute décision.
+<div class="card">
+<div class="num">02</div>
+<h3>Compte</h3>
+<p>
+Création du compte et sécurisation des informations de connexion.
+</p>
 </div>
 
-</section>
-
-<section class="how" id="fonctionnement">
-
-<h2>📘 Comment ça marche ?</h2>
-
-<div class="howgrid">
-
-<div class="howcard">
-<b>1</b>
-<h3>Inscription</h3>
-<p>Créez votre compte.</p>
+<div class="card">
+<div class="num">03</div>
+<h3>Campagnes</h3>
+<p>
+Comprendre les différents niveaux et le fonctionnement
+des campagnes avant de choisir.
+</p>
 </div>
 
-<div class="howcard">
-<b>2</b>
-<h3>Dépôt</h3>
-<p>Consultez les possibilités de dépôt proposées sur votre compte.</p>
+<div class="card">
+<div class="num">04</div>
+<h3>Parrainage</h3>
+<p>
+Découvrir le programme de recommandation et vérifier
+le barème en vigueur directement sur la plateforme.
+</p>
 </div>
 
-<div class="howcard">
-<b>3</b>
-<h3>Campagne</h3>
-<p>Choisissez votre niveau et vérifiez toutes les conditions avant l'achat.</p>
+<div class="card">
+<div class="num">05</div>
+<h3>Dépôts & retraits</h3>
+<p>
+Vérifiez soigneusement les réseaux, adresses et conditions
+avant toute transaction en cryptomonnaie.
+</p>
 </div>
 
-<div class="howcard">
-<b>4</b>
-<h3>Publicité</h3>
-<p>Ajoutez votre texte publicitaire et le lien de la publicité au moment de l'achat.</p>
+<div class="card">
+<div class="num">06</div>
+<h3>Sécurité</h3>
+<p>
+Ne communiquez jamais vos mots de passe ou codes privés
+et méfiez-vous des faux supports et liens.
+</p>
 </div>
 
 </div>
 
-</section>
 
-<section class="faq" id="faq">
+<section id="parrainage-update" style="margin-top:45px">
 
-<h2>❓ Questions fréquentes</h2>
+<div class="card" style="border-color:#d6b653">
 
-<div class="faqgrid">
-
-<div class="faqcard">
-<h3>Que vérifier avant d'acheter ?</h3>
-<p>Vérifiez le prix, les frais, la durée et toutes les conditions directement sur la plateforme.</p>
+<div class="num">
+🤝 MISE À JOUR DU PARRAINAGE
 </div>
 
-<div class="faqcard">
-<h3>Que faut-il préparer ?</h3>
-<p>Préparez votre texte publicitaire et le lien de la publicité à promouvoir.</p>
-</div>
-
-<div class="faqcard">
-<h3>Les montants sont-ils garantis ?</h3>
-<p>Non. Les montants présentés sont informatifs et doivent être vérifiés avant toute décision.</p>
-</div>
-
-</div>
-
-</section>
-
-<section class="bigcta">
-
-<h2>🚀 Prêt à découvrir ClickBaitPays ?</h2>
+<h2>
+Modification depuis le 1er octobre 2026
+</h2>
 
 <p>
-Consultez les informations et vérifiez les conditions
-avant de commencer.
+Le changement concerne
+<strong>uniquement la rémunération du parrainage</strong>.
+</p>
+
+<p>
+Pour les nouvelles campagnes, lorsqu’un
+<strong>filleul direct achète une campagne publicitaire</strong>,
+le parrain reçoit une
+<strong>commission unique correspondant à 10 % du prix
+d’achat de la campagne</strong>.
+Les frais d’activation ne sont pas inclus dans le calcul
+de cette commission.
+</p>
+
+<p>
+<strong>Exemples :</strong><br><br>
+
+77 USDT → 7,70 USDT<br>
+300 USDT → 30 USDT<br>
+600 USDT → 60 USDT<br>
+1 200 USDT → 120 USDT<br>
+2 400 USDT → 240 USDT
+</p>
+
+<h3>
+🖱️ Les clics continuent — rien ne change à ce niveau
+</h3>
+
+<p>
+Les membres doivent toujours effectuer les
+<strong>clics publicitaires prévus par leur campagne</strong>.
+Le nouveau système de parrainage ne supprime pas les clics
+et ne modifie pas leur rémunération.
+</p>
+
+<p>
+<strong>En résumé :</strong><br><br>
+
+Campagne achetée → clics quotidiens à effectuer →
+déroulement normal de la campagne.<br><br>
+
+Le 10 % concerne le parrain lorsqu’un filleul direct
+achète une nouvelle campagne.
+</p>
+
+<p class="muted">
+Les campagnes achetées avant le 1er octobre 2026 continuent
+selon les règles qui leur étaient applicables.
+Les règles de la plateforme peuvent évoluer :
+vérifiez toujours les conditions actuellement affichées
+par ClickBaitPays.
+</p>
+
+</div>
+</section>
+
+
+<section id="videos" style="margin-top:55px">
+
+<div class="title">
+
+<h2>🎬 Tutoriels vidéo</h2>
+
+<p class="muted">
+Retrouvez les vidéos de présentation et les principales
+étapes d’utilisation.
+</p>
+
+</div>
+
+
+<div class="grid">
+
+<div class="card">
+
+<h3>🎥 Présentation de ClickBaitPays</h3>
+
+<div class="video">
+
+<iframe
+src="https://www.youtube.com/embed/UyoyoRVwcAM"
+title="Présentation de ClickBaitPays"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<h3>🎥 Comment s’inscrire</h3>
+
+<div class="video">
+
+<iframe
+src="https://www.youtube.com/embed/auGaAshkTLY"
+title="Comment s’inscrire"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<h3>🎥 Achat / campagne</h3>
+
+<div class="video">
+
+<iframe
+src="https://www.youtube.com/embed/nOYok7H9hc4"
+title="Achat / campagne"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+
+
+<div class="card">
+
+<h3>🎥 Comment effectuer un retrait</h3>
+
+<div class="video">
+
+<iframe
+src="https://www.youtube.com/embed/UlkJMiipQlY"
+title="Comment effectuer un retrait"
+loading="lazy"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+
+<div class="warn">
+
+<strong>Important :</strong>
+
+ce site est un guide indépendant et n'est pas le site officiel
+de ClickBaitPays. Les règles, tarifs et conditions peuvent évoluer.
+
+Vérifiez toujours les informations directement auprès de la plateforme
+avant toute décision.
+
+<strong>Aucun rendement futur n'est garanti.</strong>
+
+</div>
+
+
+<div class="cta">
+
+<h2>
+Vous souhaitez découvrir la plateforme ?
+</h2>
+
+<p class="muted">
+Consultez les informations tranquillement et décidez par vous-même.
 </p>
 
 <a class="btn"
 href="https://clickbaitpays.me/?ref=yalimapo"
-target="_blank">
-S'INSCRIRE MAINTENANT
+target="_blank"
+rel="noopener">
+Découvrir ClickBaitPays
 </a>
 
-</section>
-<style>
-.videogrid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:18px;
-margin-top:22px;
-}
-.videocard{
-background:linear-gradient(145deg,#102b4b,#16255d);
-border:1px solid #365e94;
-border-radius:18px;
-padding:12px;
-overflow:hidden;
-box-shadow:0 12px 30px #0005;
-}
-.video-wrap{
-position:relative;
-padding-top:56.25%;
-border-radius:13px;
-overflow:hidden;
-background:#050b14;
-}
-.video-thumb{
-position:absolute;
-inset:0;
-display:block;
-}
-.video-thumb img{
-width:100%;
-height:100%;
-object-fit:cover;
-display:block;
-}
-.playbtn{
-position:absolute;
-left:50%;
-top:50%;
-transform:translate(-50%,-50%);
-width:68px;
-height:50px;
-border-radius:14px;
-background:#e62117;
-color:#fff;
-display:grid;
-place-items:center;
-font-size:27px;
-}
-</style>
-
-<section id="videos" style="margin-top:60px">
-<h2>🎬 Vidéos ClickBaitPays</h2>
-<p class="lead">Cliquez sur une vidéo pour regarder le tutoriel.</p>
-
-<div class="videogrid">
-
-<div class="videocard">
-<div class="video-wrap">
-<a class="video-thumb" href="https://youtu.be/auGaAshkTLY" target="_blank">
-<img src="https://i.ytimg.com/vi/auGaAshkTLY/hqdefault.jpg">
-<span class="playbtn">▶</span>
+<a class="btn alt"
+href="https://t.me/+FY6iF0VDSOtlNTk0"
+target="_blank"
+rel="noopener">
+💬 Rejoindre le groupe Telegram
 </a>
-</div>
-<h3>Première campagne</h3>
-</div>
-
-<div class="videocard">
-<div class="video-wrap">
-<a class="video-thumb" href="https://youtu.be/UyoyoRVwcAM" target="_blank">
-<img src="https://i.ytimg.com/vi/UyoyoRVwcAM/hqdefault.jpg">
-<span class="playbtn">▶</span>
-</a>
-</div>
-<h3>Tutoriel ClickBaitPays</h3>
-</div>
-
-<div class="videocard">
-<div class="video-wrap">
-<a class="video-thumb" href="https://youtu.be/UlkJMiipQlY" target="_blank">
-<img src="https://i.ytimg.com/vi/UlkJMiipQlY/hqdefault.jpg">
-<span class="playbtn">▶</span>
-</a>
-</div>
-<h3>Retrait — tutoriel</h3>
-</div>
-
-<div class="videocard">
-<div class="video-wrap">
-<a class="video-thumb" href="https://youtu.be/nOYok7H9hc4" target="_blank">
-<img src="https://i.ytimg.com/vi/nOYok7H9hc4/hqdefault.jpg">
-<span class="playbtn">▶</span>
-</a>
-</div>
-<h3>Stratégies — guide</h3>
-</div>
 
 </div>
-</section>
+
 </main>
 
+
 <footer>
-Présentation indépendante • Vérifiez toujours les conditions officielles de la plateforme.
+Guide indépendant ClickBaitPays — Michel • Information et découverte
 </footer>
 
 </body>
